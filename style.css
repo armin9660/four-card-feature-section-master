@@ -1,0 +1,130 @@
+:root{
+
+--Red:hsl(0, 78%, 62%);
+--Cyan:hsl(180, 62%, 55%);
+--Orange:hsl(34, 97%, 64%);
+--Blue:hsl(212, 86%, 64%);
+--Grey500: hsl(234, 12%, 34%);
+--Grey400: hsl(212, 6%, 44%);
+--White: hsl(0, 0%, 100%);
+}
+*{
+    box-sizing: border-box;
+    margin:0;
+}
+body{   
+    font-family: Poppins,Arial, Helvetica, sans-serif;
+    background-color: var(--White);
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding:1rem;
+}
+.header-texts{
+    width:40rem;
+    
+}
+#first-header{
+    color:var(--Grey400);
+    font-weight:200;
+    margin-bottom:0;
+}
+#secound-heder{
+    color:var(--Grey500);
+    font-weight:600;
+    margin-top:0.5rem;
+}
+#header-description{
+    color:var(--Grey500);
+}
+
+.cards-container{
+    display: flex;
+    width:100%;
+    align-items: center;
+    justify-content: center;
+    height:90vh;
+    gap: 1.7rem;
+    flex-wrap:wrap
+}
+.cards{
+    width:4rem;
+    border:1px solid red;
+}
+
+h3{
+    color:var(--Grey500);
+    font-weight:600;
+}
+
+
+
+img{
+    width: 5rem;
+    display: block;
+    margin-left: auto;
+}
+.left-card{
+
+    justify-content: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+.supervisor,.team-builder,.karma,.calculator{
+    width:22rem ;
+    padding:1rem;
+    margin: 1rem 0;
+    border-radius:4px;  
+    background-position-x: var(--White);
+    box-shadow: 8px 9px 24px 0px var(--Grey400);
+}
+.supervisor{
+    border-top: 5px solid var(--Cyan);
+}
+
+.team-builder{
+    border-top: 5px solid var(--Red);
+}
+.card-description{
+    margin: 1rem 0;
+    color:var(--Grey500);
+    font-weight:400;
+}
+.karma{
+    border-top: 5px solid var(--Orange);
+    margin-top:1rem;
+}
+.calculator{
+    border-top: 5px solid var(--Blue);
+}
+
+.right-card{
+    justify-content: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+@media screen and (max-width:600px) {
+    .cards-container{
+        height:auto;
+        margin-top:1rem;
+    }
+    .supervisor,.team-builder,.karma,.calculator{
+        margin:0
+    }
+    .middle-card{
+        display:flex;
+        flex-direction: column;
+        gap:1.7rem;
+    }
+    .left-card,.right-card{
+        height:auto;
+    }
+}
